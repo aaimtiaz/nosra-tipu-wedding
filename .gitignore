@@ -1,0 +1,10 @@
+.env*
+*.key
+*.pem
+*backup*
+*raw*
+*.pdf
+nosra*
+tipu*
+.DS_Store
+Thumbs.db
